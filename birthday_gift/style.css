@@ -1,0 +1,88 @@
+body{
+    font-family: "Happy Monkey", sans-serif;
+    text-align: center;
+    color: #ffffff;
+    background: linear-gradient( #edf67d, #88F07D);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1, h2, h3, h4, p{
+    text-shadow: 0 0 2px black;
+}
+#zoro{
+    color: rgb(15, 200, 15);
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+#icon{
+    width: 150px;
+    border-radius: 100%;
+    border: 5px solid #f2bb05;
+}
+#bday-age{
+    background: #f2bb05;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+#bday-date{
+    margin: 0;
+    background: #f2bb05;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+.gift-section{
+    margin-top: 20px;
+}
+.gift-title{
+    margin-bottom: 10px;
+}
+.gift-hint{
+
+}
+
+.gift-img{
+    background-image: url(/html_css/birthday_gift/gift.png);
+    background-size: cover;
+    margin: 0 auto  ;
+    height: 400px;
+    width: 400px;
+    border: 8px solid white;
+    border-radius: 10px;
+}
+#first-gift:hover{
+    background-image: url(/html_css/birthday_gift/027.gif);
+    background-size: cover;
+}
+#second-gift:hover{
+    background-image: url(/html_css/birthday_gift/051.gif);
+    background-size: cover;
+}
+#third-gift:hover{
+    background-image: url(/html_css/birthday_gift/049.gif);
+    background-size: cover;
+}
+#fourth-gift:hover{
+    background-image: url(/html_css/birthday_gift/053.gif);
+    background-size: cover;
+}
+#fifth-gift{
+    height: 300px;
+}
+#fifth-gift:hover{
+    background-image: url(/html_css/birthday_gift/060.gif);
+    background-size: cover;
+}
+#footer{
+    width: 400px;
+    font-size: 22px;
+    font-style: italic;
+}
+a{
+    color: white;
+}
